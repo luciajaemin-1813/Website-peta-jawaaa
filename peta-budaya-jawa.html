@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pulau Jawa - Provinsi & Kekayaan Budaya</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      scroll-behavior: smooth;
+    }
+    .hero {
+      background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+      url("https://images.unsplash.com/photo-1581889470536-467bdbe30cd0") center/cover;
+      color: white;
+      padding: 100px 0;
+    }
+    .section-title {
+      border-left: 5px solid #dc3545;
+      padding-left: 12px;
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">Pulau Jawa</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#jateng">Jateng</a></li>
+        <li class="nav-item"><a class="nav-link" href="#jabar">Jabar</a></li>
+        <li class="nav-item"><a class="nav-link" href="#jatim">Jatim</a></li>
+        <li class="nav-item"><a class="nav-link" href="#jakarta">DKI</a></li>
+        <li class="nav-item"><a class="nav-link" href="#penutup">Penutup</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero text-center">
+  <div class="container">
+    <h1 class="display-5 fw-bold">Pulau Jawa</h1>
+    <p class="lead">Provinsi-provinsi & Kekayaan Budayanya dengan Filosofi Kehidupan</p>
+  </div>
+</section>
+
+<div class="container my-5">
+
+<!-- ================= JAWA TENGAH ================= -->
+<section id="jateng">
+  <h2 class="section-title">Jawa Tengah (Surakarta)</h2>
+  <p><strong>Alasan:</strong> Surakarta merupakan pusat kebudayaan Jawa yang masih kuat mempertahankan tradisi keraton.</p>
+
+  <div class="accordion" id="jatengAccordion">
+
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#jateng1">
+          👘 Pakaian Adat
+        </button>
+      </h2>
+      <div id="jateng1" class="accordion-collapse collapse show">
+        <div class="accordion-body">
+          <strong>Jawi Jangkep (Pria):</strong> melambangkan pengendalian diri dan kehormatan.<br>
+          <strong>Kebaya (Wanita):</strong> kelembutan, kesederhanaan, dan hidup dalam norma.
+        </div>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#jateng2">
+          🎶 Alat Musik & Filosofi
+        </button>
+      </h2>
+      <div id="jateng2" class="accordion-collapse collapse">
+        <div class="accordion-body">
+          Gamelan melambangkan harmoni hidup dan kerukunan sosial.
+        </div>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#jateng3">
+          🏠 Rumah Adat & Budaya
+        </button>
+      </h2>
+      <div id="jateng3" class="accordion-collapse collapse">
+        <div class="accordion-body">
+          Rumah Joglo mencerminkan hubungan manusia dengan Tuhan dan sesama.
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<hr class="my-5">
+
+<!-- ================= JAWA BARAT ================= -->
+<section id="jabar">
+  <h2 class="section-title">Jawa Barat (Bandung)</h2>
+  <p><strong>Alasan:</strong> Bandung adalah pusat budaya Sunda modern dan tradisional.</p>
+
+  <div class="row g-4">
+    <div class="col-md-6">
+      <div class="card h-100">
+        <div class="card-body">
+          <h5 class="card-title">👘 Pakaian Adat</h5>
+          <p>Pangsi & Kebaya Sunda melambangkan kesederhanaan dan kedekatan dengan alam.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-6">
+      <div class="card h-100">
+        <div class="card-body">
+          <h5 class="card-title">🎶 Angklung</h5>
+          <p>Simbol kerja sama, gotong royong, dan persatuan masyarakat Sunda.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="my-5">
+
+<!-- ================= JAWA TIMUR ================= -->
+<section id="jatim">
+  <h2 class="section-title">Jawa Timur (Surabaya)</h2>
+  <p><strong>Alasan:</strong> Kota pahlawan dengan karakter masyarakat tegas dan berani.</p>
+
+  <ul class="list-group">
+    <li class="list-group-item">👘 Pesa’an Madura & Kebaya Jawa Timuran</li>
+    <li class="list-group-item">🎶 Gamelan Jawa Timur (dinamis & berani)</li>
+    <li class="list-group-item">🐂 Karapan Sapi: kerja keras & harga diri</li>
+    <li class="list-group-item">🎭 Reog Ponorogo: kepemimpinan & perlawanan</li>
+  </ul>
+</section>
+
+<hr class="my-5">
+
+<!-- ================= DKI JAKARTA ================= -->
+<section id="jakarta">
+  <h2 class="section-title">DKI Jakarta (Jakarta Pusat)</h2>
+  <p><strong>Alasan:</strong> Pusat pemerintahan dan budaya Betawi yang multikultural.</p>
+
+  <div class="row">
+    <div class="col-md-4">
+      <h5>👘 Pakaian Adat</h5>
+      <p>Baju Sadariah & Kebaya Encim mencerminkan kesederhanaan dan akulturasi budaya.</p>
+    </div>
+    <div class="col-md-4">
+      <h5>🎶 Musik Tradisional</h5>
+      <p>Gambang Kromong & Tanjidor sebagai simbol toleransi budaya.</p>
+    </div>
+    <div class="col-md-4">
+      <h5>🎭 Kesenian</h5>
+      <p>Ondel-Ondel sebagai pelindung dan identitas masyarakat Betawi.</p>
+    </div>
+  </div>
+</section>
+
+<hr class="my-5">
+
+<!-- ================= PENUTUP ================= -->
+<section id="penutup" class="text-center">
+  <h2 class="section-title d-inline-block">Penutup</h2>
+  <p class="mt-3">
+    Keberagaman budaya di Pulau Jawa menunjukkan nilai luhur berupa gotong royong,
+    kebersamaan, dan filosofi hidup yang mendalam dalam setiap unsur budaya.
+  </p>
+</section>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-light text-center py-3">
+  <small>© 2026 | Budaya Pulau Jawa</small>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
